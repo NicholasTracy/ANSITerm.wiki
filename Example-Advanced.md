@@ -27,4 +27,17 @@
 
 - The loading animation takes a few seconds — that is intentional.  
 - If symbols show as boxes or question marks, the terminal font may lack those glyphs; try another font or app.  
-- Narrow windows may wrap the table; widen the pane.  
+- Narrow windows may wrap the table; widen the pane.
+
+<!-- SCREENSHOTS:advanced:START -->
+<a id="screenshot-advanced"></a>
+## Screenshot: AdvancedExample
+
+Full advanced UI; motion shows loading bar then Enter restart
+
+![AdvancedExample static](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-advanced-static.png)
+
+**Interaction preview** (emulated keys / mouse / Wi‑Fi)
+
+![AdvancedExample motion](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-advanced-motion.gif)
+<!-- SCREENSHOTS:advanced:END -->

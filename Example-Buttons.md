@@ -34,4 +34,17 @@ PuTTY over a USB serial port usually **cannot** click buttons. Use the arrow key
 ## Tips
 
 - If arrows do nothing, confirm the terminal is focused and not capturing keys for its own menus.  
-- After Exit, upload again (or reset the board) to restart the sketch.  
+- After Exit, upload again (or reset the board) to restart the sketch.
+
+<!-- SCREENSHOTS:buttons:START -->
+<a id="screenshot-buttons"></a>
+## Screenshot: ButtonsExample
+
+Menu highlight; motion shows arrows, Enter toggle, Exit
+
+![ButtonsExample static](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-buttons-static.png)
+
+**Interaction preview** (emulated keys / mouse / Wi‑Fi)
+
+![ButtonsExample motion](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-buttons-motion.gif)
+<!-- SCREENSHOTS:buttons:END -->

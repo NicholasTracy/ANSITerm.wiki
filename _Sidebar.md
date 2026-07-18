@@ -22,3 +22,4 @@
 * [Troubleshooting](Troubleshooting)
 * [FAQ](FAQ)
 * [Report an issue](https://github.com/NicholasTracy/ANSITerm/issues/new/choose)
+* [Screenshot Roster](Screenshot-Roster)

@@ -29,4 +29,17 @@ Mouse reporting is turned **off** in this example so random mouse bytes do not i
 
 - Keep the baud rate at 9600; faster redraws need a solid USB link.  
 - If movement feels sticky, close other programs using the serial port.  
-- This example shows a proper continuous `loop()` — a good pattern for your own games and dashboards.  
+- This example shows a proper continuous `loop()` — a good pattern for your own games and dashboards.
+
+<!-- SCREENSHOTS:graphic:START -->
+<a id="screenshot-graphic"></a>
+## Screenshot: GraphicExample
+
+Arena layout; motion shows WASD movement and win banner
+
+![GraphicExample static](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-graphic-static.png)
+
+**Interaction preview** (emulated keys / mouse / Wi‑Fi)
+
+![GraphicExample motion](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-graphic-motion.gif)
+<!-- SCREENSHOTS:graphic:END -->

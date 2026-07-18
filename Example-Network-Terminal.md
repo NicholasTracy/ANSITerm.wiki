@@ -32,4 +32,17 @@ If Wi‑Fi fails to join within about 20 seconds, the sketch prints a timeout me
 
 - Phone hotspot vs home Wi‑Fi: use a network the board can join (2.4 GHz for many ESP8266 boards).  
 - Corporate / guest networks often block device-to-device telnet.  
-- For a richer network UI, use [ESP Wi‑Fi Control](Example-ESP-WiFi-Control) on ESP32/ESP8266.  
+- For a richer network UI, use [ESP Wi‑Fi Control](Example-ESP-WiFi-Control) on ESP32/ESP8266.
+
+<!-- SCREENSHOTS:network:START -->
+<a id="screenshot-network"></a>
+## Screenshot: NetworkTerminalExample
+
+Telnet UI; motion shows Wi-Fi connect then client session
+
+![NetworkTerminalExample static](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-network-static.png)
+
+**Interaction preview** (emulated keys / mouse / Wi‑Fi)
+
+![NetworkTerminalExample motion](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-network-motion.gif)
+<!-- SCREENSHOTS:network:END -->

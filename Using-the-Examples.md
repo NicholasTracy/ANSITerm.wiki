@@ -43,4 +43,16 @@ Official compile coverage is listed in the [README](https://github.com/NicholasT
 3. Change colors, text, or button labels.  
 4. Upload and test again.  
 
-When you are ready to write your own sketch from scratch, start from Basic or Buttons and keep the pattern: `Serial.begin` → `terminal.begin` → draw → read input in a loop.  
+When you are ready to write your own sketch from scratch, start from Basic or Buttons and keep the pattern: `Serial.begin` → `terminal.begin` → draw → read input in a loop.
+
+<!-- SCREENSHOTS:gallery:START -->
+| Example | Preview |
+|---------|---------|
+| [BasicExample](Example-Basic#screenshot-basic) | ![basic](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-basic-static.png) |
+| [AdvancedExample](Example-Advanced#screenshot-advanced) | ![advanced](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-advanced-static.png) |
+| [ButtonsExample](Example-Buttons#screenshot-buttons) | ![buttons](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-buttons-static.png) |
+| [GraphicExample](Example-Graphic#screenshot-graphic) | ![graphic](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-graphic-static.png) |
+| [ANSFileExample](Example-ANS-Files#screenshot-ansfile) | ![ansfile](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-ansfile-static.png) |
+| [NetworkTerminalExample](Example-Network-Terminal#screenshot-network) | ![network](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-network-static.png) |
+| [ESPWiFiControlExample](Example-ESP-WiFi-Control#screenshot-esp) | ![esp](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-esp-static.png) |
+<!-- SCREENSHOTS:gallery:END -->

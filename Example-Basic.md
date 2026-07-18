@@ -30,4 +30,17 @@
 
 ## When to move on
 
-Once this works, open [Buttons](Example-Buttons) to learn keyboard navigation between controls.  
+Once this works, open [Buttons](Example-Buttons) to learn keyboard navigation between controls.
+
+<!-- SCREENSHOTS:basic:START -->
+<a id="screenshot-basic"></a>
+## Screenshot: BasicExample
+
+Welcome UI; motion shows mouse click then Button clicked!
+
+![BasicExample static](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-basic-static.png)
+
+**Interaction preview** (emulated keys / mouse / Wi‑Fi)
+
+![BasicExample motion](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-basic-motion.gif)
+<!-- SCREENSHOTS:basic:END -->

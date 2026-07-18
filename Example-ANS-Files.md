@@ -38,4 +38,17 @@ You will see a red message about SD init. Check:
 - Wiring and power  
 - Correct CS pin  
 - Card seated and formatted  
-- Shared SPI pins not conflicting with other shields  
+- Shared SPI pins not conflicting with other shields
+
+<!-- SCREENSHOTS:ansfile:START -->
+<a id="screenshot-ansfile"></a>
+## Screenshot: ANSFileExample
+
+SD file list; motion shows arrow select and Exit
+
+![ANSFileExample static](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-ansfile-static.png)
+
+**Interaction preview** (emulated keys / mouse / Wi‑Fi)
+
+![ANSFileExample motion](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-ansfile-motion.gif)
+<!-- SCREENSHOTS:ansfile:END -->

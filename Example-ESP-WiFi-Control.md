@@ -40,4 +40,17 @@ The sketch waits only a couple of seconds for USB serial, then continues even if
 - If the USB view and telnet view both connect, both stay in sync.  
 - After changing network mode, reconnect telnet if the session drops.  
 
-More background: [Network and ESP Boards](Network-and-ESP-Boards).  
+More background: [Network and ESP Boards](Network-and-ESP-Boards).
+
+<!-- SCREENSHOTS:esp:START -->
+<a id="screenshot-esp"></a>
+## Screenshot: ESPWiFiControlExample
+
+Dual dashboard; motion shows scan, random SSIDs, connect
+
+![ESPWiFiControlExample static](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-esp-static.png)
+
+**Interaction preview** (emulated keys / mouse / Wi‑Fi)
+
+![ESPWiFiControlExample motion](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-esp-motion.gif)
+<!-- SCREENSHOTS:esp:END -->
