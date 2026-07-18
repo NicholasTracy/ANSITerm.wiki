@@ -38,13 +38,13 @@ PuTTY over a USB serial port usually **cannot** click buttons. Use the arrow key
 
 <!-- SCREENSHOTS:buttons:START -->
 <a id="screenshot-buttons"></a>
-## Screenshot: ButtonsExample
+## Preview
 
-Menu highlight; motion shows arrows, Enter toggle, Exit
+A small menu you can drive with the keyboard or mouse.
 
-![ButtonsExample static](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-buttons-static.png)
+![ButtonsExample](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-buttons-static.png)
 
-**Interaction preview** (emulated keys / mouse / Wi‑Fi)
+### In action
 
-![ButtonsExample motion](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-buttons-motion.gif)
+![ButtonsExample demo](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-buttons-motion.gif)
 <!-- SCREENSHOTS:buttons:END -->

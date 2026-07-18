@@ -36,13 +36,13 @@ If Wi‑Fi fails to join within about 20 seconds, the sketch prints a timeout me
 
 <!-- SCREENSHOTS:network:START -->
 <a id="screenshot-network"></a>
-## Screenshot: NetworkTerminalExample
+## Preview
 
-Telnet UI; motion shows Wi-Fi connect then client session
+The same kind of UI over a network connection.
 
-![NetworkTerminalExample static](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-network-static.png)
+![NetworkTerminalExample](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-network-static.png)
 
-**Interaction preview** (emulated keys / mouse / Wi‑Fi)
+### In action
 
-![NetworkTerminalExample motion](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-network-motion.gif)
+![NetworkTerminalExample demo](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-network-motion.gif)
 <!-- SCREENSHOTS:network:END -->

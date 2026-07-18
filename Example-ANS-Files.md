@@ -42,13 +42,13 @@ You will see a red message about SD init. Check:
 
 <!-- SCREENSHOTS:ansfile:START -->
 <a id="screenshot-ansfile"></a>
-## Screenshot: ANSFileExample
+## Preview
 
-SD file list; motion shows arrow select and Exit
+Browse `.ans` files from an SD card.
 
-![ANSFileExample static](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-ansfile-static.png)
+![ANSFileExample](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-ansfile-static.png)
 
-**Interaction preview** (emulated keys / mouse / Wi‑Fi)
+### In action
 
-![ANSFileExample motion](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-ansfile-motion.gif)
+![ANSFileExample demo](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-ansfile-motion.gif)
 <!-- SCREENSHOTS:ansfile:END -->

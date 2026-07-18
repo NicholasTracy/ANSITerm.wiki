@@ -34,13 +34,13 @@ Once this works, open [Buttons](Example-Buttons) to learn keyboard navigation be
 
 <!-- SCREENSHOTS:basic:START -->
 <a id="screenshot-basic"></a>
-## Screenshot: BasicExample
+## Preview
 
-Welcome UI; motion shows mouse click then Button clicked!
+Welcome screen with a clickable button.
 
-![BasicExample static](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-basic-static.png)
+![BasicExample](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-basic-static.png)
 
-**Interaction preview** (emulated keys / mouse / Wi‑Fi)
+### In action
 
-![BasicExample motion](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-basic-motion.gif)
+![BasicExample demo](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-basic-motion.gif)
 <!-- SCREENSHOTS:basic:END -->

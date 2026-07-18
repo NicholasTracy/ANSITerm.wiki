@@ -46,6 +46,8 @@ Official compile coverage is listed in the [README](https://github.com/NicholasT
 When you are ready to write your own sketch from scratch, start from Basic or Buttons and keep the pattern: `Serial.begin` → `terminal.begin` → draw → read input in a loop.
 
 <!-- SCREENSHOTS:gallery:START -->
+## What the examples look like
+
 | Example | Preview |
 |---------|---------|
 | [BasicExample](Example-Basic#screenshot-basic) | ![basic](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-basic-static.png) |

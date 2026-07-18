@@ -44,13 +44,13 @@ More background: [Network and ESP Boards](Network-and-ESP-Boards).
 
 <!-- SCREENSHOTS:esp:START -->
 <a id="screenshot-esp"></a>
-## Screenshot: ESPWiFiControlExample
+## Preview
 
-Dual dashboard; motion shows scan, random SSIDs, connect
+Scan networks and connect from a terminal dashboard.
 
-![ESPWiFiControlExample static](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-esp-static.png)
+![ESPWiFiControlExample](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-esp-static.png)
 
-**Interaction preview** (emulated keys / mouse / Wi‑Fi)
+### In action
 
-![ESPWiFiControlExample motion](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-esp-motion.gif)
+![ESPWiFiControlExample demo](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-esp-motion.gif)
 <!-- SCREENSHOTS:esp:END -->

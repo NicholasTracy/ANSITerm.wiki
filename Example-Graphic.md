@@ -33,13 +33,13 @@ Mouse reporting is turned **off** in this example so random mouse bytes do not i
 
 <!-- SCREENSHOTS:graphic:START -->
 <a id="screenshot-graphic"></a>
-## Screenshot: GraphicExample
+## Preview
 
-Arena layout; motion shows WASD movement and win banner
+A tiny arena game using WASD keys.
 
-![GraphicExample static](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-graphic-static.png)
+![GraphicExample](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-graphic-static.png)
 
-**Interaction preview** (emulated keys / mouse / Wi‑Fi)
+### In action
 
-![GraphicExample motion](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-graphic-motion.gif)
+![GraphicExample demo](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-graphic-motion.gif)
 <!-- SCREENSHOTS:graphic:END -->

@@ -31,13 +31,13 @@
 
 <!-- SCREENSHOTS:advanced:START -->
 <a id="screenshot-advanced"></a>
-## Screenshot: AdvancedExample
+## Preview
 
-Full advanced UI; motion shows loading bar then Enter restart
+Tables, symbols, and a Start Again control.
 
-![AdvancedExample static](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-advanced-static.png)
+![AdvancedExample](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-advanced-static.png)
 
-**Interaction preview** (emulated keys / mouse / Wi‑Fi)
+### In action
 
-![AdvancedExample motion](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-advanced-motion.gif)
+![AdvancedExample demo](https://raw.githubusercontent.com/NicholasTracy/ANSITerm/master/docs/screenshots/ex-advanced-motion.gif)
 <!-- SCREENSHOTS:advanced:END -->
