@@ -1,0 +1,1 @@
+ANSITerm is open source under the [LGPL-3.0](https://github.com/NicholasTracy/ANSITerm/blob/master/LICENSE.txt) license. · [Repository](https://github.com/NicholasTracy/ANSITerm) · [Issues](https://github.com/NicholasTracy/ANSITerm/issues)
